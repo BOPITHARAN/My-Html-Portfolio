@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bopitharan — Full-Stack Developer</title>
+  <meta name="description" content="Bopitharan is a Full-Stack Developer from Sri Lanka building modern, scalable web applications with React, Node.js, and PostgreSQL." />
+  <meta name="theme-color" content="#0A0E1A" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bopitharan — Full-Stack Developer" />
+  <meta property="og:description" content="Full-Stack Developer specializing in modern, scalable, user-friendly web applications." />
+  <!-- Add a 1200x630 preview image at this path for link-share cards -->
+  <meta property="og:image" content="./assets/og-cover.png" />
+
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header / Navigation ===== -->
+  <header id="site-header">
+    <nav class="nav-inner" aria-label="Primary">
+      <a href="#top" class="logo">Bopitharan<span class="logo-dot">.</span></a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to light theme" aria-pressed="false">
+          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.55 1.55M18.25 18.25l1.55 1.55M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.55-1.55M18.25 5.75l1.55-1.55"/></svg>
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M20.5 14.2A8.7 8.7 0 1 1 9.8 3.5a7 7 0 0 0 10.7 10.7Z"/></svg>
+        </button>
+
+        <button id="hamburger" class="hamburger-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section id="top" class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">// full_stack_developer</p>
+          <h1 class="hero-title">Hi, I'm <span class="accent-text">Bopitharan</span></h1>
+          <p class="hero-role">Full-Stack Developer</p>
+          <p class="hero-intro">
+            I'm a Sri Lankan Full-Stack Developer passionate about building modern, scalable, and
+            user-friendly digital experiences. I specialize in frontend and backend development,
+            transforming ideas into reliable and intuitive web applications.
+          </p>
+
+          <div class="btn-row">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+
+          <div class="social-row" aria-label="Social links">
+            <a href="https://github.com/" class="social-link" aria-label="GitHub profile" target="_blank" rel="noopener noreferrer">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.66.5 12.03c0 5.1 3.29 9.42 7.86 10.95.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.55-3.87-1.55-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.71 1.26 3.37.97.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.26 5.69.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .31.21.67.8.56A10.53 10.53 0 0 0 23.5 12.03C23.5 5.66 18.35.5 12 .5Z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com/" class="social-link" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.94 6 2.5 6S0 4.88 0 3.5 1.06 1 2.5 1s2.48 1.12 2.48 2.5ZM.24 8.24h4.48V23H.24V8.24ZM8.06 8.24h4.3v2.01h.06c.6-1.1 2.06-2.26 4.24-2.26 4.53 0 5.37 2.87 5.37 6.6V23h-4.48v-6.86c0-1.64-.03-3.74-2.35-3.74-2.36 0-2.72 1.75-2.72 3.62V23H8.06V8.24Z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="terminal">
+            <div class="terminal-bar">
+              <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+              <span class="terminal-title">bopitharan@dev — zsh</span>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+              <p><span class="prompt">$</span> whoami</p>
+              <p class="type-line" id="type-line-1"></p>
+              <p><span class="prompt">$</span> stack --list</p>
+              <p class="type-line" id="type-line-2"></p>
+              <p class="cursor-line"><span class="prompt">$</span> <span class="blink-cursor">▍</span></p>
+            </div>
+          </div>
+          <div class="grid-swatch" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="section">
+      <p class="section-eyebrow">// 01_about</p>
+      <h2 class="section-title">About Me</h2>
+
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>
+            I'm a full-stack developer who enjoys the whole journey of building software — from
+            shaping an interface a user actually enjoys, to designing the API and data layer that
+            keeps it running reliably behind the scenes.
+          </p>
+          <p>
+            My approach is practical: understand the problem first, choose the simplest tool that
+            solves it well, and write code that the next developer (often future me) can read
+            without a guide. I care about clean architecture as much as clean UI.
+          </p>
+          <p>
+            I'm genuinely curious about technology — new frameworks, better patterns, faster
+            tooling — and I like turning that curiosity into real, working products rather than
+            just tutorials.
+          </p>
+        </div>
+
+        <aside class="about-facts reveal" aria-label="Quick facts">
+          <div class="fact-row">
+            <span class="fact-key">location</span>
+            <span class="fact-val">Sri Lanka</span>
+          </div>
+          <div class="fact-row">
+            <span class="fact-key">role</span>
+            <span class="fact-val">Full-Stack Developer</span>
+          </div>
+          <div class="fact-row">
+            <span class="fact-key">focus</span>
+            <span class="fact-val">Web Apps · UI/UX · APIs</span>
+          </div>
+          <div class="fact-row">
+            <span class="fact-key">status</span>
+            <span class="fact-val"><span class="status-dot"></span>Open to opportunities</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="section">
+      <p class="section-eyebrow">// 02_skills</p>
+      <h2 class="section-title">Skills &amp; Technologies</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <h3>Frontend</h3>
+          <div class="badge-row">
+            <span class="badge">HTML5</span><span class="badge">CSS3</span><span class="badge">JavaScript</span>
+            <span class="badge">React</span><span class="badge">Next.js</span><span class="badge">TypeScript</span>
+            <span class="badge">Tailwind CSS</span><span class="badge">Material UI</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Backend</h3>
+          <div class="badge-row">
+            <span class="badge">Node.js</span><span class="badge">Express.js</span><span class="badge">REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Database</h3>
+          <div class="badge-row">
+            <span class="badge">MySQL</span><span class="badge">PostgreSQL</span><span class="badge">Supabase</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Tools &amp; DevOps</h3>
+          <div class="badge-row">
+            <span class="badge">Git</span><span class="badge">GitHub</span><span class="badge">Docker</span><span class="badge">Postman</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Design</h3>
+          <div class="badge-row">
+            <span class="badge">Figma</span><span class="badge">Photoshop</span><span class="badge">shadcn/ui</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Services ===== -->
+    <section id="services" class="section">
+      <p class="section-eyebrow">// 03_services</p>
+      <h2 class="section-title">Services</h2>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M3 5.5A1.5 1.5 0 0 1 4.5 4h15A1.5 1.5 0 0 1 21 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5v-13Z"/><path stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M3 8.5h18"/></svg>
+          </div>
+          <h3>Web Application Development</h3>
+          <p>End-to-end builds — from architecture and data modelling to a shipped, working product.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="m8 9-4 3 4 3M16 9l4 3-4 3M13.5 6.5l-3 11"/></svg>
+          </div>
+          <h3>Frontend Development</h3>
+          <p>Fast, accessible interfaces built with React, Next.js and modern component systems.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 6.5c0-1.1 3.58-2 8-2s8 .9 8 2-3.58 2-8 2-8-.9-8-2Zm0 0V17.5c0 1.1 3.58 2 8 2s8-.9 8-2V6.5M4 12c0 1.1 3.58 2 8 2s8-.9 8-2"/></svg>
+          </div>
+          <h3>Backend &amp; API Development</h3>
+          <p>Secure, well-documented REST APIs built with Node.js and Express.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 3c-3.3 0-6 1-6 2.5S8.7 8 12 8s6-1 6-2.5S15.3 3 12 3ZM6 5.5V18c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5V5.5M6 11.75c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5"/></svg>
+          </div>
+          <h3>Database Solutions</h3>
+          <p>Schema design and query optimisation across PostgreSQL, MySQL and Supabase.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 20V10m0 10h4v-6H4m12-4V4m0 16h4V13h-4m-8-3h4v13h-4z"/></svg>
+          </div>
+          <h3>UI/UX Implementation</h3>
+          <p>Translating Figma designs into pixel-accurate, interactive interfaces.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="4" y="2.5" width="16" height="19" rx="2" stroke="currentColor" stroke-width="1.7"/><path stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M9 18h6"/></svg>
+          </div>
+          <h3>Responsive Web Design</h3>
+          <p>Layouts that hold up cleanly from a 4K monitor down to a small phone screen.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v3m0 9v3m7.5-7.5h-3m-9 0h-3m10.6-5.1-2.1 2.1m-6 6-2.1 2.1m12.3 0-2.1-2.1m-6-6-2.1-2.1"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
+          </div>
+          <h3>Maintenance &amp; Optimization</h3>
+          <p>Performance audits, refactors and ongoing support for existing applications.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section">
+      <p class="section-eyebrow">// 04_projects</p>
+      <div class="section-head-row">
+        <h2 class="section-title">Projects</h2>
+        <div class="filter-row" role="tablist" aria-label="Filter projects by technology">
+          <button class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="backend">Backend</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="fullstack">Full-Stack</button>
+        </div>
+      </div>
+
+      <!--
+        Replace the placeholder content below with your real projects.
+        Keep the data-tags attribute in sync with the filter buttons above
+        (space-separated: frontend / backend / fullstack).
+      -->
+      <div class="projects-grid" id="projects-grid">
+        <article class="project-card reveal" data-tags="fullstack">
+          <div class="project-media">
+            <div class="project-media-placeholder" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.5" d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5v-13Z"/><path stroke="currentColor" stroke-width="1.5" d="m6 16 3.5-4 3 3L17 10l1 1.5"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Project Name One</h3>
+            <p>Add a short description of what this project does and the problem it solves.</p>
+            <div class="badge-row">
+              <span class="badge badge-sm">React</span><span class="badge badge-sm">Node.js</span><span class="badge badge-sm">PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="text-link">Live Demo →</a>
+              <a href="#" class="text-link">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-tags="frontend">
+          <div class="project-media">
+            <div class="project-media-placeholder" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.5" d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5v-13Z"/><path stroke="currentColor" stroke-width="1.5" d="m6 16 3.5-4 3 3L17 10l1 1.5"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Project Name Two</h3>
+            <p>Add a short description of what this project does and the problem it solves.</p>
+            <div class="badge-row">
+              <span class="badge badge-sm">Next.js</span><span class="badge badge-sm">Tailwind CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="text-link">Live Demo →</a>
+              <a href="#" class="text-link">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-tags="backend">
+          <div class="project-media">
+            <div class="project-media-placeholder" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.5" d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5v-13Z"/><path stroke="currentColor" stroke-width="1.5" d="m6 16 3.5-4 3 3L17 10l1 1.5"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Project Name Three</h3>
+            <p>Add a short description of what this project does and the problem it solves.</p>
+            <div class="badge-row">
+              <span class="badge badge-sm">Express.js</span><span class="badge badge-sm">Supabase</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="text-link">Live Demo →</a>
+              <a href="#" class="text-link">GitHub →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="projects-empty" hidden>No projects tagged for this filter yet.</p>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section id="experience" class="section">
+      <p class="section-eyebrow">// 05_experience</p>
+      <h2 class="section-title">Experience &amp; Education</h2>
+
+      <!-- Add further roles/education as list items; include dates once confirmed. -->
+      <ol class="timeline">
+        <li class="timeline-item reveal">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <p class="timeline-kicker">Experience</p>
+            <h3>Internship — Web Development</h3>
+            <p class="timeline-meta">Add company name and dates</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <p class="timeline-kicker">Education</p>
+            <h3>B.E. Bachelor's Degree — Computer Science &amp; Engineering</h3>
+            <p class="timeline-meta">Add institution name and dates</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== GitHub Stats ===== -->
+    <section id="github-stats" class="section">
+      <p class="section-eyebrow">// 06_github</p>
+      <h2 class="section-title">GitHub Activity</h2>
+      <p class="section-lede">Live stats pulled directly from GitHub — replace <code>your-username</code> below with yours.</p>
+
+      <div class="stats-grid">
+        <div class="stats-card reveal">
+          <img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&hide_title=true&theme=transparent&hide_border=true" alt="GitHub stats summary" loading="lazy" width="100%" />
+        </div>
+        <div class="stats-card reveal">
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&hide_title=true&theme=transparent&hide_border=true" alt="Most used languages" loading="lazy" width="100%" />
+        </div>
+        <div class="stats-card stats-card-wide reveal">
+          <img src="https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=transparent&hide_border=true" alt="GitHub contribution streak" loading="lazy" width="100%" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section">
+      <p class="section-eyebrow">// 07_contact</p>
+      <h2 class="section-title">Contact Me</h2>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p class="contact-lede">Have a project in mind or just want to say hello? My inbox is open.</p>
+
+          <a class="contact-row" href="mailto:you@example.com">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.7" d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Z"/><path stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="m4 6.5 8 6.5 8-6.5"/></svg>
+            </span>
+            <span>you@example.com</span>
+          </a>
+          <a class="contact-row" href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.94 6 2.5 6S0 4.88 0 3.5 1.06 1 2.5 1s2.48 1.12 2.48 2.5ZM.24 8.24h4.48V23H.24V8.24ZM8.06 8.24h4.3v2.01h.06c.6-1.1 2.06-2.26 4.24-2.26 4.53 0 5.37 2.87 5.37 6.6V23h-4.48v-6.86c0-1.64-.03-3.74-2.35-3.74-2.36 0-2.72 1.75-2.72 3.62V23H8.06V8.24Z"/></svg>
+            </span>
+            <span>linkedin.com/in/your-profile</span>
+          </a>
+          <a class="contact-row" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.66.5 12.03c0 5.1 3.29 9.42 7.86 10.95.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.55-3.87-1.55-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.71 1.26 3.37.97.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.26 5.69.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .31.21.67.8.56A10.53 10.53 0 0 0 23.5 12.03C23.5 5.66 18.35.5 12 .5Z"/></svg>
+            </span>
+            <span>github.com/your-username</span>
+          </a>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required />
+            <span class="form-error" data-error-for="name"></span>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required />
+            <span class="form-error" data-error-for="email"></span>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <span class="form-error" data-error-for="message"></span>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <!-- This form validates client-side only. Connect it to an email service
+               (e.g. Formspree, EmailJS) or your own backend to actually deliver messages. -->
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Bopitharan</p>
+        <p class="footer-role">Full-Stack Developer</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a href="https://github.com/" aria-label="GitHub profile" target="_blank" rel="noopener noreferrer">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.66.5 12.03c0 5.1 3.29 9.42 7.86 10.95.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.55-3.87-1.55-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.71 1.26 3.37.97.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.26 5.69.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .31.21.67.8.56A10.53 10.53 0 0 0 23.5 12.03C23.5 5.66 18.35.5 12 .5Z"/></svg>
+        </a>
+        <a href="https://linkedin.com/" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.94 6 2.5 6S0 4.88 0 3.5 1.06 1 2.5 1s2.48 1.12 2.48 2.5ZM.24 8.24h4.48V23H.24V8.24ZM8.06 8.24h4.3v2.01h.06c.6-1.1 2.06-2.26 4.24-2.26 4.53 0 5.37 2.87 5.37 6.6V23h-4.48v-6.86c0-1.64-.03-3.74-2.35-3.74-2.36 0-2.72 1.75-2.72 3.62V23H8.06V8.24Z"/></svg>
+        </a>
+      </div>
+    </div>
+    <p class="footer-copy">© <span id="year"></span> Bopitharan. All rights reserved.</p>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" hidden>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
